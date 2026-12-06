@@ -1,0 +1,832 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/matthewlau225/Python/blob/main/Python\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "4E2ahRN48Ivm",
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 35
+        },
+        "outputId": "0bf5fd71-a1ba-4434-cc5c-937c5ebeafef"
+      },
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "'Oski'"
+            ],
+            "application/vnd.google.colaboratory.intrinsic+json": {
+              "type": "string"
+            }
+          },
+          "metadata": {},
+          "execution_count": 2
+        }
+      ],
+      "source": [
+        "# Problem 1\n",
+        "\n",
+        "bear = \"Oski\"\n",
+        "berkeley = bear\n",
+        "\n",
+        "# What will berkeley output? Uncomment the line below to see!\n",
+        "berkeley"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 2\n",
+        "\n",
+        "bear = \"Oski\"\n",
+        "berkeley = bear\n",
+        "bear = \"Joe Bruin\"\n",
+        "\n",
+        "# What will berkeley output? Why? Uncomment the line below to see!\n",
+        "berkeley"
+      ],
+      "metadata": {
+        "id": "lxorny6A8ThP",
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 35
+        },
+        "outputId": "82ce09eb-989a-4dba-f0a2-616cd551025e"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "'Oski'"
+            ],
+            "application/vnd.google.colaboratory.intrinsic+json": {
+              "type": "string"
+            }
+          },
+          "metadata": {},
+          "execution_count": 3
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 3\n",
+        "a = 3 + 2\n",
+        "b = 3 * 2\n",
+        "c = 3 // 2\n",
+        "b = 3 / 2\n",
+        "\n",
+        "# What variable type is a?\n",
+        "# print(\"Variable type of a:\", type(a))\n",
+        "# What variable type is b?\n",
+        "print(\"Variable type of b:\", type(b))\n",
+        "# What variable type is c?\n",
+        "print(\"Variable type of c:\", type(c))\n",
+        "\n",
+        "# What is a + b + c?\n",
+        "# print(\"a + b + c:\", a + b + c)\n",
+        "\n",
+        "# What is the variable type of the sum a + b + c?\n",
+        "# print(\"Variable type of the sum:\", type(a + b + c))"
+      ],
+      "metadata": {
+        "id": "DCgif0Ao9u2o",
+        "outputId": "b79c40fb-e0f9-4def-89ab-028579e60d09",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Variable type of b: <class 'float'>\n",
+            "Variable type of c: <class 'int'>\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 4\n",
+        "\n",
+        "mystery_number = (100 / 4 + (50 * 0.5) ** (1/2)) % 5\n",
+        "\n",
+        "# What will mystery_number? Uncomment the line below to see!\n",
+        "# mystery_number"
+      ],
+      "metadata": {
+        "id": "1vJDUWBV9fmR"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 5\n",
+        "# What will these output?"
+      ],
+      "metadata": {
+        "id": "PIs8tgzV-kbP"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 5a\n",
+        "print(5 > 3)\n",
+        "print(3 <= 3)\n",
+        "print(9 != \"nine\")"
+      ],
+      "metadata": {
+        "id": "cxnnw_vy-yh4"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 5b\n",
+        "print(10 == 10)\n",
+        "print(10 == \"10\")"
+      ],
+      "metadata": {
+        "id": "cHjpdNAh-17Q"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 5c\n",
+        "gpa = 3.8\n",
+        "volunteer_hours = 120\n",
+        "\n",
+        "has_scholarship = gpa > 3.5 and volunteer_hours >= 100\n",
+        "print(has_scholarship)"
+      ],
+      "metadata": {
+        "id": "ea-P4HXh_9Fp"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 5d\n",
+        "print(4 < 5 or (not (3 == \"3\")))"
+      ],
+      "metadata": {
+        "id": "TdW86tzoASmr"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "not(3 == \"3\")"
+      ],
+      "metadata": {
+        "id": "x5l9QoJpNPd0"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "4 < 5"
+      ],
+      "metadata": {
+        "id": "va01Cc5ZNeJr"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "True or True"
+      ],
+      "metadata": {
+        "id": "SU9XjbXgNhgN"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 6\n",
+        "age = 16\n",
+        "us_citizen = True\n",
+        "can_vote = age > 18 and us_citizen\n",
+        "print(\"16 year olds can vote:\", can_vote)\n",
+        "\n",
+        "age = age + 1\n",
+        "print(\"17 year olds can vote:\", can_vote)\n",
+        "\n",
+        "# Hm... is this output correct? Why or why not? How do we fix it?\n",
+        "age += 1\n",
+        "print(\"18 year olds can vote:\", can_vote)\n",
+        "print(age)\n"
+      ],
+      "metadata": {
+        "id": "_WG9kTcO-7eC"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 7\n",
+        "\"\"\"\n",
+        "A movie theater charges different prices depending on age.\n",
+        "How would we write this in Python?\n",
+        "Rules\n",
+        "\t•\tUnder 13 → Child ticket ($8)\n",
+        "\t•\t13–64 → Adult ticket ($12)\n",
+        "\t•\t65+ → Senior ticket ($9)\n",
+        "\"\"\"\n",
+        "\n",
+        "# initialize age to a random number (your age perhaps!)\n",
+        "age = 22\n",
+        "\n",
+        "if age ____ :\n",
+        "    print(\"Child ticket\")\n",
+        "elif age ___ ___ age ___:\n",
+        "    print(\"Adult ticket\")\n",
+        "else :\n",
+        "    print(\"Senior ticket\")"
+      ],
+      "metadata": {
+        "id": "AcmcrYE0VcWU"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 8a\n",
+        "# Before running this cell, discuss-- what prints?\n",
+        "score = 85\n",
+        "\n",
+        "if score >= 90:\n",
+        "    print(\"A\")\n",
+        "elif score >= 80:\n",
+        "    print(\"B\")\n",
+        "elif score >= 70:\n",
+        "    print(\"C\")\n",
+        "else:\n",
+        "    print(\"D\")"
+      ],
+      "metadata": {
+        "id": "ojCqmrYRV8xB"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 8b\n",
+        "# What prints in this cell?\n",
+        "\n",
+        "score = 85\n",
+        "if score >= 70:\n",
+        "    print(\"C\")\n",
+        "elif score >= 80:\n",
+        "    print(\"B\")\n",
+        "else:\n",
+        "    print(\"A\")"
+      ],
+      "metadata": {
+        "id": "nr78kqHiWDi3"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 9 Rock, Paper, Scissors?\n",
+        "\"\"\"\n",
+        "You and your friend are playing rock, paper, and scissors. However, they insist that fire and water are valid options. Fill in the function below to\n",
+        "check if your friend is playing a valid option. A valid option is when a player chooses rock, paper, or scissors. If they do print 'Valid option!', if not\n",
+        "print 'Please choose a valid option.' .\n",
+        "\n",
+        "Note - We will explain what a function is later on. For now just fill in the if - else statements.\n",
+        "\"\"\"\n",
+        "\n",
+        "def rock_paper_scissors_checker(choice):\n",
+        "  choice = choice.lower() # This just ensures that we are only dealing with lower case letters\n",
+        "  ### TO DO: Replace _____ with your code ####\n",
+        "\n",
+        "  if ________ : # Condtion\n",
+        "    ______      # Action\n",
+        "  elif _______: # Condtion\n",
+        "    _______     # Action\n",
+        "  elif _______: # Condtion\n",
+        "    ______      # Action\n",
+        "  else:\n",
+        "    _______     # Action\n",
+        "\n",
+        "#call the rock_paper_scissors_checker function by passing in your choice of string\n",
+        "mychoice = ...\n",
+        "rock_paper_scissors_checker(mychoice)"
+      ],
+      "metadata": {
+        "id": "qvc82P3I-kxv"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 10 - what will this output?\n",
+        "text = \"abcdefgh\""
+      ],
+      "metadata": {
+        "id": "lgwXN6DNWpTj"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 10a\n",
+        "text[2:5]"
+      ],
+      "metadata": {
+        "id": "PAp0gcjNW7VL"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 10b\n",
+        "text[::2]"
+      ],
+      "metadata": {
+        "id": "iDSzJdnoW-MP"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 10c\n",
+        "text[4:]"
+      ],
+      "metadata": {
+        "id": "FX5-7qM5XHP7"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 10d\n",
+        "text[1::2]"
+      ],
+      "metadata": {
+        "id": "polLRS5eXKZg"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 10e\n",
+        "text[::-1]"
+      ],
+      "metadata": {
+        "id": "DgMv5Ze9XNoy"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 11 Marray Christmas\n",
+        "\"\"\"\n",
+        "SANTA NEEDS HELP! Santa's Christmas bag is filled with toys and coal. He is scared he is going to give children coal on Chrsitmas by accident.\n",
+        "Help him by cleaning Santa's Christmas bag. Please use array slicing to clean the bag.\n",
+        "\n",
+        "Hint: You can slice an array multiple times\n",
+        "\"\"\"\n",
+        "bag = [\"Coal\", \"Coal\", \"Clothes\", \"Coal\", \"PS5\", \"Coal\", \"Paints\"]\n",
+        "\n",
+        "### TO DO: Replace _____ with your code ####\n",
+        "#hint: try getting rid of the first two Coal values , see the result, then get rid of the last two Coal values\n",
+        "\n",
+        "new_bag = bag[2::2]\n",
+        "new_bag"
+      ],
+      "metadata": {
+        "id": "uYXayi_8F8kA"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problemm 12a\n",
+        "# What will this print?\n",
+        "fruits = [\"apple\", \"banana\", \"mango\"]\n",
+        "\n",
+        "for fruit in fruits:\n",
+        "    print(fruit)"
+      ],
+      "metadata": {
+        "id": "NllRJ6O8Yt3I"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 12b\n",
+        "# What will this print?\n",
+        "for c in \"hello\":\n",
+        "    print(c)"
+      ],
+      "metadata": {
+        "id": "3uGgNOvQY569"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 12c\n",
+        "# Compute the sum using a for loop\n",
+        "numbers = [3, 5, 2, 8]\n",
+        "total = 0\n",
+        "\n",
+        "for num in numbers:\n",
+        "    total += num\n",
+        "\n",
+        "print(total)"
+      ],
+      "metadata": {
+        "id": "XeMhbLVqZCgs"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 12d\n",
+        "# Print only even numbers\n",
+        "nums = [1,2,3,4,5,6]\n",
+        "\n",
+        "for ___ in ____:\n",
+        "    if ___ :\n",
+        "        print(___)"
+      ],
+      "metadata": {
+        "id": "Tg82yyjQZI1H"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 13a\n",
+        "# How many times does this print?\n",
+        "\n",
+        "x = 0\n",
+        "while x < 10:\n",
+        "    print(x)\n",
+        "    x += 2"
+      ],
+      "metadata": {
+        "id": "ldw35b7YZVu6"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 13b\n",
+        "# Fix this bug\n",
+        "x = 0\n",
+        "while x < 5:\n",
+        "    print(x)"
+      ],
+      "metadata": {
+        "id": "r-ziH67NZmi9"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 13c\n",
+        "# You can do this with user input too!\n",
+        "password = \"\"\n",
+        "\n",
+        "while password != \"python\":\n",
+        "    password = input(\"Enter password: \")"
+      ],
+      "metadata": {
+        "id": "su2KQR2OYvLy"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 13d - create a Guess the Number game\n",
+        "secret_number = ... # set your own secret number\n",
+        "\n",
+        "print(\"Welcome to Guess the Number!\")\n",
+        "print(\"Try to guess the secret number.\")\n",
+        "\n",
+        "#hint: calling an input() function allows user to give their own input\n",
+        "guess = ...\n",
+        "\n",
+        "while ____ :\n",
+        "\n",
+        "    if ____ :\n",
+        "        print(\"Too low!\")\n",
+        "\n",
+        "    elif ____ :\n",
+        "        print(\"Too high!\")\n",
+        "\n",
+        "    guess = ______\n",
+        "\n",
+        "print(\"You guessed it!\")"
+      ],
+      "metadata": {
+        "id": "B9_XS4esZz54"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 14\n",
+        "# Create a dictionary that keeps track of how many times each letter appears in a word\n",
+        "fruit = \"banana\"\n",
+        "fruits = {}\n",
+        "print(fruits)\n",
+        "fruits[\"fruit\"] = fruit\n",
+        "\n",
+        "print(fruits)"
+      ],
+      "metadata": {
+        "id": "-0xDTsM1aTlg"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "bio = {'my_age':22, \"name\": \"Kenneth\"}\n",
+        "bio['name'] = \"Wassup\"\n",
+        "bio"
+      ],
+      "metadata": {
+        "id": "Muz8dk6fWawU"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 15\n",
+        "\"\"\"\n",
+        "Each player has their own game stats.\n",
+        "Tasks:\n",
+        "\t1.\tPrint Bob’s errors.\n",
+        "\t2.\tSet Alice’s \"Finished\" to True.\n",
+        "\t3.\tPrint Alice’s updated dictionary.\n",
+        "\"\"\"\n",
+        "game_stats = {\n",
+        "    \"Alice\": {\"keys\": 5, \"errors\": 0, \"Finished\": False},\n",
+        "    \"Bob\": {\"keys\": 7, \"errors\": 2, \"Finished\": False}\n",
+        "}\n",
+        "\n",
+        "# 1. Print Bob's errors\n",
+        "print(\"Bob's Errors:\")\n",
+        "\n",
+        "# your code here\n",
+        "\n",
+        "# 2. Set Alice's 'Finished' to True\n",
+        "print(\"\\nSetting Alice's 'Finished' to True...\")\n",
+        "\n",
+        "# your code here\n",
+        "\n",
+        "# 3. Print Alice's Updated Dictionary\n",
+        "print(\"Alice's Updated Dictionary:\")\n",
+        "\n",
+        "# your code here"
+      ],
+      "metadata": {
+        "id": "vuYkWWe7bbh6"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 16 - Accuracy Calculator\n",
+        "# Write a function that calcualtes the accuracy of keys typed\n",
+        "def accuracy(total_keys, mistakes):\n",
+        "    \"\"\"\n",
+        "    total_keys: total number of keys pressed\n",
+        "    mistakes: number of wrong keys pressed\n",
+        "    Returns: percentage correct (0–100)\n",
+        "    \"\"\"\n",
+        "    if total_keys == 0:\n",
+        "        return ___  # <-- avoid dividing by zero\n",
+        "\n",
+        "    # TO DO: calculate percentage of correct keys\n",
+        "    percent_correct = ___\n",
+        "\n",
+        "    return ___\n",
+        "\n",
+        "#calling the function accuracy. Change around the parameters to see different results!\n",
+        "accuracy(20, 5)"
+      ],
+      "metadata": {
+        "id": "onjzCgDEchdO"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 17 - Count Mistakes\n",
+        "\"\"\"\n",
+        "Write a function count_mistakes(typed, target) that:\n",
+        "\t•\tTakes two strings: typed (what the user typed) and target (the correct passage)\n",
+        "\t•\tReturns:\n",
+        "\t1.\tmistakes — number of characters that do not match\n",
+        "\t2.\tfirst_wrong_index — index of the first wrong character (or -1 if none)\n",
+        "\"\"\"\n",
+        "\n",
+        "def count_mistakes(typed, target):\n",
+        "    mistakes = 0\n",
+        "    first_wrong_index = -1\n",
+        "\n",
+        "    # TO DO: loop over characters in typed\n",
+        "    for i in range(len(typed)): # len(typed) returns the length of typed (in characters)\n",
+        "        if typed[i] != target[i]:\n",
+        "            mistakes += 1\n",
+        "            if first_wrong_index == -1:\n",
+        "                first_wrong_index = i\n",
+        "\n",
+        "    return mistakes, first_wrong_index\n",
+        "\n",
+        "#play around with the parameters\n",
+        "count_mistakes(\"I like bansnes\", \"i love bananas\")"
+      ],
+      "metadata": {
+        "id": "vQtj54fXckbw"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Problem 18\n",
+        "ingredients = [\"Carne Asada\", \"Cheese\", \"Guacamole\", \"Tortillas\"]\n",
+        "\n",
+        "def taqueria(orders, counts):\n",
+        "    \"\"\"\n",
+        "    orders: list of order names, e.g. [\"Carne Asada Taco\", \"Quesabirria\"]\n",
+        "    counts: list of integers corresponding to ingredients available\n",
+        "    \"\"\"\n",
+        "\n",
+        "    # Step 1: Create a dictionary mapping ingredient -> available count\n",
+        "    stock = {}\n",
+        "    for i in range(len(ingredients)):\n",
+        "        stock[ingredients[i]] = counts[i]\n",
+        "\n",
+        "    # Step 2: Menu with ingredients needed for each item\n",
+        "    menu = {\n",
+        "        \"Carne Asada Taco\": {\"Carne Asada\": 1, \"Tortillas\": 1, \"Guacamole\": 1},\n",
+        "        \"Quesabirria\": {\"Carne Asada\": 1, \"Tortillas\": 1, \"Cheese\": 2}\n",
+        "    }\n",
+        "\n",
+        "    # Step 3: Track number of orders we can fulfill\n",
+        "    num_orders_fulfilled = 0\n",
+        "\n",
+        "    # Step 4: Loop through orders\n",
+        "    for ___ in ___:\n",
+        "        can_fulfill = True\n",
+        "\n",
+        "        # Step 4a: Check if all ingredients are available\n",
+        "        for ingredient, amount_needed in menu[___].items():\n",
+        "            if stock[ingredient] < amount_needed:\n",
+        "                can_fulfill = False\n",
+        "                break\n",
+        "\n",
+        "        # Step 5: If we can fulfill, update stock and increment counter\n",
+        "        if can_fulfill:\n",
+        "            num_orders_fulfilled += ___\n",
+        "            for ingredient, amount_needed in menu[___].items():\n",
+        "                #hint: if we used but some amount of ingredient, how much out stock goes down\n",
+        "                stock[ingredient] -= ___\n",
+        "\n",
+        "    return num_orders_fulfilled"
+      ],
+      "metadata": {
+        "id": "6oep_IDzIX8E"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "my_orders = [\"Carne Asada Taco\", \"Quesabirria\", \"Carne Asada Taco\"]\n",
+        "my_counts = [3, 4, 2, 3] # 3 Carne Asada, 4 Cheese, 2 Guacamole, 3 Tortillas\n",
+        "\n",
+        "taqueria(my_orders,my_counts)"
+      ],
+      "metadata": {
+        "id": "kaUZRsHmzFfu"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "uGnfmzIOPSEw"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
